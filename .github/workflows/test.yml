@@ -1,0 +1,14 @@
+name: test-reusable-workflow
+
+on:
+  workflow_call:
+    inputs: {} # if needed
+    secrets: {} # if needed
+
+jobs:
+  submit-dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Display Message
+        run: |
+          echo "Hello from reusable workflow!"
